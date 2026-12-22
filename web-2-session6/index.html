@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animated Product</title>
+    <link rel="stylesheet" href="./src/css/main.css" />
+  </head>
+
+  <body>
+    <!-- OPEN / CLOSE -->
+
+    <input type="checkbox" id="open" />
+
+    <label for="open" class="Open">OPEN</label>
+    <label for="open" class="close">CLOSE</label>
+
+    <!-- MAIN DESIGN -->
+
+    <div class="main-design">
+      <!-- SQUARES -->
+
+      <div class="product top-left"></div>
+      <div class="product top-center"></div>
+      <div class="product top-right"></div>
+
+      <div class="product center-left"></div>
+      <div class="product center-right"></div>
+
+      <div class="product bottom-left"></div>
+      <div class="product bottom-center"></div>
+      <div class="product bottom-right"></div>
+
+      <!-- PRODUCT FLIP -->
+
+      <input type="checkbox" id="flip" />
+
+      <div class="products">
+        <!-- FRONT -->
+
+        <label for="flip" class="show">
+          <img src="./src/images/rolex watch.jpeg" alt="Rolex GMT Master 2" />
+        </label>
+
+        <!-- BACK -->
+
+        <div class="back">
+          <h2>Rolex Gmt Master 2</h2>
+
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti
+            perferendis hic est in quae, fuga accusamus magnam harum! Commodi.
+          </p>
+
+          <h3>$12000</h3>
+
+          <a href="#">Buy</a>
+
+          <label for="flip" class="flip-back">BACK</label>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

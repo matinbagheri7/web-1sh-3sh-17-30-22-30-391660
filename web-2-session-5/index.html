@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/css/main.css" />
+    <title>session-5</title>
+  </head>
+  <body>
+    <a class="A" href="./description.html">More</a>
+
+    <div class="card">
+      <label class="click" for="click">click</label>
+      <input type="checkbox" name="click" id="click" />
+      <div class="product">
+        <img src="./src/images/rolex watch.jpeg" alt="watch" />
+
+        <div class="product-caption">
+          <h1>Rolex Gmt Master 2</h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti
+            perferendis hic est in quae, fuga accusamus magnam harum! Commodi
+            sed aspernatur ut accusantium, enim provident? Commodi laudantium
+            natus, incidunt autem ducimus eum itaque, consectetur iste velit
+            accusantium quam libero. Esse blanditiis id repellendus dolor
+            accusantium veritatis voluptatum necessitatibus consequuntur! Dicta!
+          </p>
+          <b>$12000</b>
+        </div>
+      </div>
+      <div class="right"></div>
+      <div class="left"></div>
+    </div>
+
+    <script>
+      let music = new Audio();
+      music.src = "./src/audio/m-1.mp3";
+      let card = document.querySelector(".card");
+      card.addEventListener("mouseenter", () => {
+        music.play();
+      });
+      card.addEventListener("mouseleave", () => {
+        music.pause();
+      });
+    </script>
+  </body>
+</html>
